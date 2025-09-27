@@ -1,8 +1,7 @@
-import { RenderMode, ServerRoute } from '@angular/ssr';
+// src/app/app.routes.server.ts
+import { Routes } from '@angular/router';
+import { appRoutes } from './app.routes';
 
-export const serverRoutes: ServerRoute[] = [
-  {
-    path: '**',
-    renderMode: RenderMode.Prerender
-  }
-];
+
+export const appServerRoutes: Routes = [...appRoutes];
+

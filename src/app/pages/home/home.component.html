@@ -1,0 +1,137 @@
+<!-- home.component.html -->
+<section class="home">
+<section class="banner">
+  <div class="banner-form">
+  <div class="banner-content">
+    <h1>
+      Explore <span class="highlight">the world</span><br> with us
+    </h1>
+    <p class="muted">Discover possibilities of travelling!</p>
+    <button class="btn-explore" (click)="search()">Explore</button>
+  </div>
+
+  </div>
+  
+</section>
+<section class="search">
+<div class="search-form-wrapper">
+  <form [formGroup]="searchForm" (ngSubmit)="search()" class="search-form">
+  <!-- Location -->
+  <div class="form-field">
+    <div class="field-content">
+      <label for="location">Location </label>
+      <br>
+      <input
+        id="location"
+        type="text"
+        formControlName="location"
+        placeholder="Spain, Azores..."
+      />
+    </div>
+  </div>
+
+  <!-- Dates -->
+  <div class="form-field divider">
+    <div class="field-content">
+      <label for="dateFrom">Date </label>
+      <br>
+        <input id="dateFrom" type="date" formControlName="dateFrom" />
+        <span class="dash"> To </span>
+        <input id="dateTo" type="date" formControlName="dateTo" />
+    
+    </div>
+  </div>
+
+  <!-- Guests -->
+  <div class="form-field divider">
+    <div class="field-content">
+      <label for="guests">Guests </label>
+      <br>
+      <input id="guests" type="number" formControlName="guests" placeholder="2" />
+    </div>
+  </div>
+
+  <!-- Submit -->
+  <div class="form-field divider">
+    <button class="btn-search" type="submit">Search</button>
+  </div>
+</form>
+</div>
+</section>
+<!-- <section class="section">
+  <h2>Featured offers</h2>
+  <div class="card-grid">
+    <div
+      class="offer-card pointer"
+      *ngFor="let t of featured"
+      (click)="goToOffer(t.id)"
+    >
+      <img [src]="t.images[0]" alt="{{ t.title }}" />
+      <div class="card-content">
+        <div>
+          <div class="title">{{ t.title }}</div>
+          <div class="muted">{{ t.location }}</div>
+        </div>
+        <div class="price">
+          <div class="strong">{{ t.currency || 'EUR' }} {{ t.priceFrom }}</div>
+          <div class="muted">from</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<section class="categories">
+  <h2>Travel categories</h2>
+  <div class="category-grid">
+    <div
+      class="category-card"
+      *ngFor="let cat of categories"
+      [ngClass]="{ active: cat.active }"
+    >
+      <div class="icon">
+        <i [class]="cat.icon"></i>
+      </div>
+      <div class="label">{{ cat.label }}</div>
+    </div>
+  </div>
+</section>
+
+<section class="promo">
+  <div class="promo-card">
+    <!-- Left Content -->
+    <div class="promo-info">
+      <h2>Visit Azores</h2>
+      <p>10 nights<br />from <span class="price">$80</span> /person</p>
+      <button class="btn-explore">Explore now</button>
+    </div>
+
+    <!-- Right Images -->
+    <div class="promo-images">
+      <div class="grid">
+        <img src="https://picsum.photos/200/200?random=11" alt="Azores" />
+        <img src="https://picsum.photos/200/200?random=12" alt="Azores" />
+        <img src="https://picsum.photos/200/200?random=13" alt="Azores" />
+      </div>
+      <div class="hot-badge">HOT OFFER</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="best-offers">
+  <h2>Best offers this week</h2>
+
+  <div class="offers-grid">
+    <div class="offer-card" *ngFor="let offer of bestOffers">
+      <img [src]="offer.image" [alt]="offer.title" />
+
+      <div class="offer-info">
+        <span class="category">{{ offer.category }}</span>
+        <h3>{{ offer.title }}</h3>
+        <p>from <strong>{{ offer.currency }}{{ offer.price }}</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+</section>

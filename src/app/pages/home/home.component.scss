@@ -1,0 +1,495 @@
+/* home.component.css */
+.home{
+  padding: 15px;
+  background-color: #F2EDE4;
+}
+.banner {
+
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  //  padding: 15px;
+   justify-content: flex-start;
+  border-radius: 12px;
+  background: url("https://picsum.photos/1200/400?random=10") no-repeat center center;
+ background-size: cover;
+ overflow: hidden;
+   max-width: 1400px;
+  margin: 0 auto;
+
+  /* Optional overlay for readability */
+position: relative;
+  color: #F2EDE4;
+}
+
+ .banner-content {
+
+   flex: 1;
+ }
+
+.banner-content h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.banner-content .highlight {
+  color: #f97316;
+}
+
+.banner-content .muted {
+  color: #141212;
+  margin: 12px 0 20px;
+}
+
+.banner-form {
+  background: #b8732a7d;
+ border-radius: 12px;
+ padding-top: 80px;
+    padding-left: 80px;
+    padding-bottom: 80px;
+    padding-right: 80px;
+ }
+ .banner-content .btn-explore {
+  background-color: #122015;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.banner-content .btn-explore:hover {
+  background-color: #0f1b11;
+}
+/* search-form.component.css */
+/* Wrapper to center */
+.search{
+    margin-top: 40px;
+}
+ .search-form-wrapper {
+ display: flex;
+ justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */    
+}
+
+/* Your form styles */
+
+.search-form {
+
+  display: flex;
+  align-items: center;
+  position: relative;
+justify-content: space-between;
+  background-color: #DFD9CE;
+  border-radius: 12px;
+  padding: 15px 25px;
+  font-family: Arial, sans-serif;
+  gap: 30px; /* spacing between fields */
+}
+.form{
+    margin: 0%;
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 4px;
+  display: block;     /* ensures it behaves like a block element */
+  width: 100%; 
+}
+
+.form-field input {
+  margin-left: 2px;
+  border-radius: 5px;
+background: transparent;
+  font-size: 14px;
+  padding: 4px 0;
+
+}
+
+.form-field input:focus {
+
+  border-bottom: 1px solid #f97316;
+}
+.divider {
+  padding-left: 20px;
+  border-left: 1px solid #f97316;
+}
+.btn-search {
+  background-color: #122015;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-search:hover {
+  background-color: #0f1b11;
+}
+
+
+
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.offer-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.offer-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-weight: 700;
+}
+
+.price {
+  text-align: right;
+}
+
+.price .strong {
+  font-weight: 700;
+}
+
+.price .muted,
+.card-content .muted {
+  color: #888;
+  font-size: 13px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-explore {
+  background-color: #f97316;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-explore:hover {
+  background-color: #f97316;
+}
+
+.btn-search {
+  background-color: #122015;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-search:hover {
+  background-color: #0f1b11;
+}
+/* search-form.component.css */
+.categories {
+  text-align: center;
+   padding-top: 60px;
+    padding-left: 80px;
+    padding-bottom: 80px;
+    padding-right: 80px;
+  background: #F2EDE4;
+
+  h2 {
+    padding: 20px;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #122015;
+  }
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.category-card {
+  width: 160px;
+  height: 160px;
+  border-radius: 16px;
+  background: #e8e3db;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-5px);
+    background: #f4eee6;
+  }
+
+  &.active {
+    background: #f97316;
+    color: #fff;
+
+    .icon {
+      background: rgba(255, 255, 255, 0.6);
+    }
+  }
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #f5f2ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #f97316;
+  margin-bottom: 12px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #333;
+}
+
+
+.promo {
+  margin: 40px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.promo-card {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background: #ded1b2; /* beige-like background */
+  border-radius: 12px;
+   background-size: cover;
+  padding: 30px;
+  max-width: 1400px;
+   width: 90%;
+  gap: 24px;
+  position: relative;
+   overflow: hidden;
+     margin: 0 auto;
+}
+  
+  /* Optional overlay for readability */
+
+.promo-info {
+  flex: 1;
+   text-align: center;
+}
+
+.promo-info h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #122015;
+  margin: 20px;
+  
+}
+
+.promo-info p {
+  font-size: 16px;
+  margin: 20px;
+ 
+}
+
+.promo-info .price {
+  font-weight: bold;
+  font-size: 22px;
+  color: #000;
+  
+}
+
+.btn-explore {
+       /* makes button behave nicely */
+  background: #f97316;
+  color: #fff;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s;
+  
+}
+
+.btn-explore:hover {
+  background: #EA580C;
+  
+}
+
+.promo-images {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.promo-images .grid {
+  display: flex ;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.promo-images img {
+  display: grid;
+  border-radius: 10px;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+}
+
+.hot-badge {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  background: #f97316;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.best-offers {
+  text-align: center;
+  padding: 40px 20px;
+
+  h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+  }
+}
+
+.offers-grid {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.offer-card {
+  position: relative;
+  width: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+  }
+
+  img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .offer-info {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    background: rgba(234, 226, 217, 0.95);
+    padding: 12px 18px;
+    border-radius: 10px;
+    text-align: left;
+
+    .category {
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: #5a4634;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 0 0 6px;
+      color: #122015;
+    }
+
+    p {
+      font-size: 14px;
+      margin: 0;
+
+      strong {
+        font-size: 16px;
+        color: #f97316;
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+/* 🎨 Color Variables */
+$header-bg: #F2EDE4;
+$text-color: #000;
+$accent-color: #f97316;
+$input-bg: #fff;
+$input-border: #ccc;
+$input-text: #888;
+
+/* ✅ Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: $header-bg;
+  color: $text-color;
+  flex-wrap: wrap; /* ✅ allows wrapping on small screens */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 28px;
+  font-weight: bold;
+  color: $text-color;
+
+  img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  i {
+    font-size: 22px;
+    color: $accent-color;
+  }
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $accent-color;
+    }
+
+    &.active {
+      border-bottom: 2px solid $accent-color;
+      color: $accent-color;
+    }
+  }
+}
+
+/* ✅ Search Bar */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  background: $input-bg;
+  border: 1px solid $input-border;
+  border-radius: 25px;
+  padding: 8px 14px;
+  transition: border-color 0.3s ease;
+  max-width: 300px;
+  width: 100%;
+
+  i {
+    color: $input-text;
+    margin-right: 8px;
+  }
+
+  input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+    background: transparent;
+  }
+
+  &:focus-within {
+    border-color: $accent-color;
+  }
+}
+
+/* ✅ Mobile View */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 10px;
+
+    a {
+      font-size: 16px;
+      padding: 8px 0;
+    }
+  }
+
+  .search-bar {
+    margin: 10px 0;
+  }
+}
+
+
+  .search-bar {
+    margin: 10px 0;
+  }
+

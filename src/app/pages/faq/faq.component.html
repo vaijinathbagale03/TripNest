@@ -1,0 +1,23 @@
+<!-- src/app/pages/faq/faq.component.html -->
+<section class="banner small">
+  <h2>FAQ</h2>
+  <p class="muted">Search for answers here</p>
+</section>
+
+<section class="section">
+  <mat-accordion>
+    <mat-expansion-panel *ngFor="let s of sections">
+      <mat-expansion-panel-header>
+        <mat-panel-title>{{s.title}}</mat-panel-title>
+      </mat-expansion-panel-header>
+      <mat-list>
+        <mat-list-item *ngFor="let it of s.items">
+          <div>
+            <div class="q">{{it.q}}</div>
+            <div class="muted">{{it.a}}</div>
+          </div>
+        </mat-list-item>
+      </mat-list>
+    </mat-expansion-panel>
+  </mat-accordion>
+</section>

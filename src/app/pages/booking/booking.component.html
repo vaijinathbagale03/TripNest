@@ -1,0 +1,79 @@
+<section>
+  <h2>Ordering trip</h2>
+  <div class="layout">
+
+    <!-- Left Column -->
+    <div class="left">
+      <mat-card>
+        <h3>Guest info</h3>
+        <div formArrayName="guestInfo">
+          <div *ngFor="let g of guestArray.controls; let i = index" [formGroupName]="i" class="row">
+            <mat-form-field class="flex1">
+              <mat-label>Name and surname</mat-label>
+              <input matInput formControlName="name">
+            </mat-form-field>
+            <mat-form-field class="dob">
+              <mat-label>Date of birth</mat-label>
+              <input matInput type="date" formControlName="dateOfBirth">
+            </mat-form-field>
+            <button mat-icon-button color="warn" (click)="removeGuest(i)" *ngIf="guestArray.length > 1">
+              <mat-icon>remove_circle</mat-icon>
+            </button>
+          </div>
+        </div>
+        <button mat-button (click)="addGuest()">Add guest</button>
+
+        <h3>Billing info</h3>
+        <!-- Use type assertion to tell Angular it's a FormGroup -->
+        <div [formGroup]="billingInfo">
+          <mat-form-field class="w100">
+            <mat-label>Street address</mat-label>
+            <input matInput formControlName="street">
+          </mat-form-field>
+          <div class="row">
+            <mat-form-field class="flex1">
+              <mat-label>Post code</mat-label>
+              <input matInput formControlName="postcode">
+            </mat-form-field>
+            <mat-form-field class="flex1">
+              <mat-label>City</mat-label>
+              <input matInput formControlName="city">
+            </mat-form-field>
+          </div>
+        </div>
+
+        <h3>Contact</h3>
+        <div [formGroup]="contactInfo">
+          <mat-form-field class="w100">
+            <mat-label>Email address</mat-label>
+            <input matInput formControlName="email">
+          </mat-form-field>
+          <mat-form-field class="w100">
+            <mat-label>Phone number</mat-label>
+            <input matInput formControlName="phone">
+          </mat-form-field>
+        </div>
+
+        <div class="right">
+          <button class="btn-accent" (click)="submit()" [disabled]="submitting">Send reservation</button>
+        </div>
+      </mat-card>
+    </div>
+
+    <!-- Right Column -->
+    <div class="rightCol">
+      <mat-card>
+        <h3>Summary</h3>
+        <ng-container *ngIf="trip; else none">
+          <div class="title">{{ trip.title }}</div>
+          <div class="muted">{{ trip.location }}</div>
+          <div class="sum">From: <strong>{{ trip.priceFrom }} {{ trip.currency || 'EUR' }}</strong></div>
+        </ng-container>
+        <ng-template #none>
+          <div class="muted">No trip selected</div>
+        </ng-template>
+      </mat-card>
+    </div>
+
+  </div>
+</section>

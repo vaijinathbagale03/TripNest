@@ -1,0 +1,30 @@
+<footer class="footer">
+  <div class="newsletter">
+    <h2>Subscribe to our newsletter</h2>
+    <p>Know about our new offers first!</p>
+
+    <form (ngSubmit)="subscribe()" class="newsletter-form">
+      <input
+        type="email"
+        placeholder="@gmail.com"
+        [formControl]="emailControl"
+        required
+      />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="brand">
+      <span class="logo">🌍</span>
+      <span class="brand-name">Travel</span>
+    </div>
+
+    <p>Copyright © 2010-2023, All rights reserved.</p>
+
+    <div class="links">
+      <a href="#">Legal</a>
+      <a href="#">Privacy policy</a>
+    </div>
+  </div>
+</footer>

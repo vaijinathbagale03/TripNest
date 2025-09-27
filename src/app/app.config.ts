@@ -1,13 +1,26 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners, provideZoneChangeDetection } from '@angular/core';
-import { provideRouter } from '@angular/router';
+// src/app/app.config.ts
+import { InjectionToken } from '@angular/core';
 
-import { routes } from './app.routes';
-import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
+export interface AppConfig {
+  appName: string;
+  apiBaseUrl: string;
+  currency: string;
+  theme: {
+    primary: string;
+    accent: string;
+    bg: string;
+  };
+}
 
-export const appConfig: ApplicationConfig = {
-  providers: [
-    provideBrowserGlobalErrorListeners(),
-    provideZoneChangeDetection({ eventCoalescing: true }),
-    provideRouter(routes), provideClientHydration(withEventReplay())
-  ]
+export const APP_CONFIG = new InjectionToken<AppConfig>('APP_CONFIG');
+
+export const APP_CONFIG_VALUE: AppConfig = {
+  appName: 'TripNext',
+  apiBaseUrl: '/api',
+  currency: 'EUR',
+  theme: {
+    primary: '#0F2F22',
+    accent: '#FF8A2F',
+    bg: '#F5EFE6'
+  }
 };

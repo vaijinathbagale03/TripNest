@@ -1,0 +1,65 @@
+<!-- src/app/pages/offer/offer.component.html -->
+<section class="offer">
+<section class="banner small">
+  <div class="banner-form">
+  <div class="banner-content">
+    <h1>
+      Beach Getaway
+    </h1>
+    <p class="muted">Discover possibilities of travelling!</p>
+   
+  </div>
+
+  </div>
+</section>
+<section>
+  <div class="filter-bar">
+  <select>
+    <option value="" disabled selected>Dates</option>
+    <option *ngFor="let d of dates" [value]="d">{{ d }}</option>
+  </select>
+
+  <select >
+    <option value="" disabled selected>Guests</option>
+    <option *ngFor="let g of guests" [value]="g">{{ g }}</option>
+  </select>
+
+  <select >
+    <option value="" disabled selected>Location</option>
+    <option *ngFor="let l of locations" [value]="l">{{ l }}</option>
+  </select>
+
+  <select>
+    <option value="" disabled selected>Transfer type</option>
+    <option *ngFor="let t of transferTypes" [value]="t">{{ t }}</option>
+  </select>
+
+  <select >
+    <option value="" disabled selected>Price</option>
+    <option *ngFor="let p of prices" [value]="p">{{ p }}</option>
+  </select>
+</div>
+<section class="section">
+  <h2>{{ trips.length }} trips available</h2>
+
+  <div class="card-grid">
+    <mat-card *ngFor="let t of trips" class="trip-card">
+      
+      <!-- Live image from Unsplash with fallback -->
+            <img [src]="'assets/images/' + t.images[0]" alt="{{t.title}}" class="trip-image">
+
+      <div class="trip-info">
+        <h3 class="trip-title">{{ t.title }}</h3>
+        <p class="trip-location">{{ t.location }}</p>
+        <p class="trip-dates">
+          {{ t.startDate | date:'dd/MM' }} - {{ t.endDate | date:'dd/MM/yyyy' }}
+        </p>
+      </div>
+
+      <div class="trip-price">
+        <span>from</span>
+        <strong>{{ t.currency || '€' }} {{ t.priceFrom }}</strong>
+      </div>
+    </mat-card>
+  </div>
+</section>

@@ -1,0 +1,12 @@
+/* src/app/pages/booking/booking.component.scss */
+.layout{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+.left{flex:1;min-width:320px}
+.rightCol{width:360px;min-width:280px}
+.row{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.flex1{flex:1}
+.w100{width:100%}
+.dob{width:160px}
+.right{display:flex;justify-content:flex-end;margin-top:16px}
+mat-card{padding:16px}
+.title{font-weight:700}
+.sum{margin-top:8px}
